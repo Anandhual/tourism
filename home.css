@@ -1,0 +1,67 @@
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.custom-navbar {
+    background-color:black;
+}
+
+.custom-navbar .nav-link,
+.custom-navbar .navbar-brand {
+    color: black !important;
+    font-weight: 600;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #b51b1b !important;
+}
+
+.navbar-brand img {
+    border-radius: 10px;
+}
+
+/* Hero Section */
+.hero {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background: #4276ab;
+}
+
+.hero h1 {
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 1.2rem;
+}
+
+/* Cards */
+.card {
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Gallery */
+.gallery img {
+    transition: transform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    background-color: #254dc6;
+    color: black;
+    text-align: center;
+    padding: 20px;
+}

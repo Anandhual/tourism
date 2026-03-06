@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.custom-navbar {
+    background-color: rgb(193, 138, 56);
+}
+
+.custom-navbar .nav-link,
+.custom-navbar .navbar-brand {
+    color: black !important;
+    font-weight: 600;
+}
+
+.custom-navbar .nav-link.active {
+    text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+    background-image: url(./img/travel.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    height: 80vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Cards */
+.card {
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* Card Images */
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Gallery hover (if used later) */
+.gallery img {
+    transition: transform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    background-color: #2b2510;
+    text-align: center;
+    padding: 15px;
+    font-weight: bold;
+}
+.imgb{
+    background-image: url(./img/travel1.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    height: 1000px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
